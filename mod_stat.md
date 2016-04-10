@@ -21,7 +21,32 @@ _id_descr_ - Comments. The text field that will be added to user-output for all 
 
 _id_index_ - Custom defragmentation rule. If you know, that all frames with that ID  fragmented, and some bytes are index/counter byte, then you can tell mod_stat to rebuilt all chain. In this example (0-2-1) we are telling mod_stat that index bytes are from 0 to 2nd position and counter starts at value 1:
 
-`00 01 61 61`
-`00 02 62 62 `
+    00 01 61 61
+    00 02 62 62
+
+This two packets will be reassembled into 61616262 on traffic analysis stage.
+
+### action parameters
+
+None.
+
+### user commands
+
+**Print current table** - p
+
+Print all sniffed frames in short table. Example of output:
+
+> BUS     ID   LENGTH MESSAGE          ASCII    DESCR     COUNT
+> Default 318  3      080009                              6545 
+> Default 318  3      080018                              7069 
+> Default 1359 8      0146443435313823 .FD4518# VIN value 141  
+> Default 1359 8      033034313535000c .04155.. VIN value 124  
+> Default 1359 8      0000000004000013          VIN value 198  
+> Default 1359 8      02323232424e323a .222BN2: VIN value 184  
+> Default 749  1      12                                  59   
+> Default 749  1      33                                  60   
+> Default 749  1      25                                  70   
+
+
 
  
