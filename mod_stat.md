@@ -47,6 +47,17 @@ Print all sniffed frames in short table. Example of output:
     Default 749  1      33                                  60   
     Default 749  1      25                                  70   
 
+**Analyses of captured traffic** - a <params>
 
+Analyzing of captured traffic. If no parameters then all analyzing methods will be executed:
 
+FRAG - mod_stat will try to find control/index byte to fragment all chain. By default it could detect situations when same chain of data sending in the loop and first byte is index. Like in the example in print table section. The output will be:
+
+    De-Fragmented frames (using loop-based detection):
+    
+    	ID 1036 and length 28
+    		Data: 0000000400001346443435313823323232424e323a3034313535000c
+    		ASCII: .......FD4518#222BN2:222BN2..
+
+    De-Fragmented frames (using user's META data): 
  
