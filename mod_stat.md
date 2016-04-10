@@ -36,16 +36,16 @@ None.
 
 Print all sniffed frames in short table. Example of output:
 
-> BUS     ID   LENGTH MESSAGE          ASCII    DESCR     COUNT
-> Default 318  3      080009                              6545 
-> Default 318  3      080018                              7069 
-> Default 1359 8      0146443435313823 .FD4518# VIN value 141  
-> Default 1359 8      033034313535000c .04155.. VIN value 124  
-> Default 1359 8      0000000004000013          VIN value 198  
-> Default 1359 8      02323232424e323a .222BN2: VIN value 184  
-> Default 749  1      12                                  59   
-> Default 749  1      33                                  60   
-> Default 749  1      25                                  70   
+    BUS     ID   LENGTH MESSAGE          ASCII    DESCR     COUNT
+    Default 318  3      080009                              6545 
+    Default 318  3      080018                              7069 
+    Default 1359 8      0146443435313823 .FD4518# VIN value 141  
+    Default 1359 8      033034313535000c .04155.. VIN value 124  
+    Default 1359 8      0000000004000013          VIN value 198  
+    Default 1359 8      02323232424e323a .222BN2: VIN value 184  
+    Default 749  1      12                                  59   
+    Default 749  1      33                                  60   
+    Default 749  1      25                                  70   
 
 
 
