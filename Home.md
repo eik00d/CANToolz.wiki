@@ -8,3 +8,4 @@ Info about modules:
 
 * [mod_stat](https://github.com/eik00d/CANToolz/wiki/mod_stat)
 * [gen_replay](https://github.com/eik00d/CANToolz/wiki/gen_replay)
+* in process to add more docs
