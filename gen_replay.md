@@ -19,7 +19,7 @@ If this parameter is set, then during replay action this delay (in seconds, but 
 
 Change working mode to sniff/non-sniff. If sniff then all input frames from PIPE will be saved in memory.
 
-**Load packets from file ** - l, <filename>
+**Load packets from file** - l, <filename>
 
 Load CAN frames from file (this file should be in replay format).
 Replay format example:
