@@ -10,7 +10,7 @@ This parameter tells module which offset should be used for UDS response ID. By 
 
 **meta_file** - optional. no values by default.
 
-Path to a meta file that will be used for this traffic. Meta file describes already known things in the traffic. Metafile format (and possible features):
+Path to a META file that will be used for this traffic. META file describes already known things in the traffic. File format (and possible features):
 
     1800:id_descr:Description text
     1900:id_index:0-2-1
@@ -47,7 +47,9 @@ Print all sniffed frames in short table. Example of output:
     Default 749  1      33                                  60   
     Default 749  1      25                                  70   
 
-**Analyses of captured traffic** - a <params>
+DESCR field will be set only if META data exists for that ID.
+
+**Analyses of captured traffic** - a, <params>
 
 Analyzing of captured traffic. If no parameters then all analyzing methods will be executed:
 
@@ -61,3 +63,36 @@ FRAG - mod_stat will try to find control/index byte to fragment all chain. By de
 
     De-Fragmented frames (using user's META data): 
  
+Also if user has provided META data for custom indexes, this action will try to reassemble chosen IDs based on META rules.
+In our example we do not have this META information.
+
+ISO - mod_stat will try to find messages that have been sent in ISO-TP (ISO 15765-2) format and print those
+UDS - mod_stat will try to find UDS services(ISO 14229-1:2013) based on sniffed requests and responses (over ISO-TP)
+
+**Clean table** - c
+
+Free memory and clean all saved frames.
+
+**Meta-data: add description for ID** - i, <ID>, <description>
+
+Add comment for chosen CAN frame ID as META data
+
+**Meta-data: add index-byte for ID** - x, <ID>, <index>-<range>-<start_value>
+
+Add custom index byte for ID, then on analysis stage mod_stat will use this info for defragmentation.
+
+**Load meta-data** - l, <filename>
+
+Load META data from the file
+
+**Save meta-data** - z, <filename>
+
+Save current META data to file
+
+**Dump ALL in replay format** - r, <filename>
+
+Save ALL sniffed CAN frames in replay format. Later you can share this file with colleagues or replay by yourself without car (via mod_replay module)
+
+**Dump STAT in CSV format ** - d, <filename>
+
+Save statistics table (like you see whe you do 'print table') into CSV file. 
