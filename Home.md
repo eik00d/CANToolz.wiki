@@ -2,9 +2,7 @@
 
 TBD. 
 
-Right now only README.md avaiable 8)
-
-Also some API and design info can be found here - [Slides about CANToolz](www.slideshare.net/AlexeySintsov/testing-can-network-with-help-of-cantoolz)
+Also some API and design info can be found here - [Into into CANToolz](http://asintsov.blogspot.de/2016/03/yet-another-car-hacking-tool.html)
 
 Info about modules:
 
