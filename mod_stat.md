@@ -1,4 +1,3 @@
-## mod_stat
 
 This module is designed for CAN traffic sniffing and analyses. Module receives CAN frame from PIPE and saves it in the memory
 
