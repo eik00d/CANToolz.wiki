@@ -95,4 +95,4 @@ Save ALL sniffed CAN frames in replay format. Later you can share this file with
 
 **Dump STAT in CSV format ** - d, <filename>
 
-Save statistics table (like you see whe you do 'print table') into CSV file. 
+Save statistics table (like you see when you do 'print table') into CSV file. 
