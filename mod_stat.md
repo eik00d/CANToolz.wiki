@@ -90,7 +90,7 @@ Save current META data to file
 
 **Dump ALL in replay format** - r, <filename>
 
-Save ALL sniffed CAN frames in replay format. Later you can share this file with colleagues or replay by yourself without car (via mod_replay module)
+Save ALL sniffed CAN frames in replay format. Later you can share this file with colleagues or replay by yourself without car (via [gen_replay](https://github.com/eik00d/CANToolz/wiki/gen_replay) module)
 
 **Dump STAT in CSV format ** - d, <filename>
 
