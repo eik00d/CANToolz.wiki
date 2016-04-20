@@ -11,19 +11,17 @@ This parameter tells module which offset should be used for UDS response ID. By 
 
 Path to a META file that will be used for this traffic. META file describes already known things in the traffic. File format (and possible features):
 
-    1800:id_descr:Description text
-    1900:id_index:0-2-1
+{
+ 'description':{
+   (1337,'00FF'):'action 1 description',
+   (1337,'0000'):'action 2 description
+  }
+}
 
-first row is ID, second type of meta-data and third is data. Currently module support two types of metadata:
+1337 - CAN frame ID
+'00FF' - regex for CAN frame data
 
-_id_descr_ - Comments. The text field that will be added to user-output for all packets with chosen ID. This will help to identify already known CAN frames and sort and keep knowledge.
-
-_id_index_ - Custom defragmentation rule. If you know, that all frames with that ID  fragmented, and some bytes are index/counter byte, then you can tell mod_stat to rebuilt all chain. In this example (0-2-1) we are telling mod_stat that index bytes are from 0 to 2nd position and counter starts at value 1:
-
-    00 01 61 61
-    00 02 62 62
-
-This two packets will be reassembled into 61616262 on traffic analysis stage.
+So all frames 1337:3:00FF11 - will be commented as 'action 1 description'
 
 ### action parameters
 
@@ -60,25 +58,29 @@ FRAG - mod_stat will try to find control/index byte to fragment all chain. By de
     		Data: 0000000400001346443435313823323232424e323a3034313535000c
     		ASCII: .......FD4518#222BN2:222BN2..
 
-    De-Fragmented frames (using user's META data): 
  
-Also if user has provided META data for custom indexes, this action will try to reassemble chosen IDs based on META rules.
-In our example we do not have this META information.
-
 ISO - mod_stat will try to find messages that have been sent in ISO-TP (ISO 15765-2) format and print those
 UDS - mod_stat will try to find UDS services(ISO 14229-1:2013) based on sniffed requests and responses (over ISO-TP)
+
+**Enable/Disable Diff mode** - F
+
+When DIFF mode is enabled, you collect sniffed frames into different buffer. Then actions 'print diff' and 'print diff (ne ID only)' available. 
+
+**Print Diff frames** - I, <NUM>
+
+Available only in Diff mode. Doing comparison of all CAN frames collected in DIFF mode with CAN frames that were collected before DIFF mode was enabled. Then print only CAN frames that were found only during DIFF mode, but not before. This can be used to find "changes" in CAN traffic (data section have been changed). NUM - is filter by count.
+
+**Print Diff frames (new ID only)** - N, <NUM>
+
+Available only in Diff mode. Doing comparison of all CAN frames collected in DIFF mode with CAN frames that were collected before DIFF mode was enabled. Then print only CAN frames with new Arbitration ID (those ID found onl during DIFF mode, but not before). This can be used to find "new devices" in CAN traffic. NUM - is filter by count.
 
 **Clean table** - c
 
 Free memory and clean all saved frames.
 
-**Meta-data: add description for ID** - i, <ID>, <description>
+**Meta-data: add description for ID** - i, <ID>, <regex>, <description>
 
 Add comment for chosen CAN frame ID as META data
-
-**Meta-data: add index-byte for ID** - x, <ID>, <index>-<range>-<start_value>
-
-Add custom index byte for ID, then on analysis stage mod_stat will use this info for defragmentation.
 
 **Load meta-data** - l, <filename>
 
