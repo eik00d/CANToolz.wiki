@@ -66,34 +66,37 @@ UDS - mod_stat will try to find UDS services(ISO 14229-1:2013) based on sniffed 
 
 When DIFF mode is enabled, you collect sniffed frames into different buffer. Then actions 'print diff' and 'print diff (ne ID only)' available. 
 
-**Print Diff frames** - I, <NUM>
+**Print Diff frames** - I, 1 parameter(optional): NUM
 
 Available only in Diff mode. Doing comparison of all CAN frames collected in DIFF mode with CAN frames that were collected before DIFF mode was enabled. Then print only CAN frames that were found only during DIFF mode, but not before. This can be used to find "changes" in CAN traffic (data section have been changed). NUM - is filter by count.
 
-**Print Diff frames (new ID only)** - N, <NUM>
+**Print Diff frames (new ID only)** - N,  1 parameter(optional): NUM
 
 Available only in Diff mode. Doing comparison of all CAN frames collected in DIFF mode with CAN frames that were collected before DIFF mode was enabled. Then print only CAN frames with new Arbitration ID (those ID found onl during DIFF mode, but not before). This can be used to find "new devices" in CAN traffic. NUM - is filter by count.
+
+**Dump Diff in replay format** - Y, 1 parameter: filename
+Available only in Diff mode. Dump DIFF frames (like I operation) into replay file. Can be replayed with  [gen_replay](https://github.com/eik00d/CANToolz/wiki/gen_replay)
 
 **Clean table** - c
 
 Free memory and clean all saved frames.
 
-**Meta-data: add description for ID** - i, <ID>, <regex>, <description>
+**Meta-data: add description for ID** - i, 3 parameters: ID, regex, description
 
 Add comment for chosen CAN frame ID as META data
 
-**Load meta-data** - l, <filename>
+**Load meta-data** - l, 1 parameter: filename
 
 Load META data from the file
 
-**Save meta-data** - z, <filename>
+**Save meta-data** - z, 1 parameter: filename
 
 Save current META data to file
 
-**Dump ALL in replay format** - r, <filename>
+**Dump ALL in replay format** - r, 1 parameter: filename
 
 Save ALL sniffed CAN frames in replay format. Later you can share this file with colleagues or replay by yourself without car (via [gen_replay](https://github.com/eik00d/CANToolz/wiki/gen_replay) module)
 
-**Dump STAT in CSV format ** - d, <filename>
+**Dump STAT in CSV format ** - d, 1 parameter: filename
 
 Save statistics table (like you see when you do 'print table') into CSV file. 
