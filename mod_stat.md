@@ -64,7 +64,7 @@ UDS - mod_stat will try to find UDS services(ISO 14229-1:2013) based on sniffed 
 
 **Enable/Disable Diff mode** - F
 
-When DIFF mode is enabled, you collect sniffed frames into different buffer. Then actions 'print diff' and 'print diff (ne ID only)' available. 
+When DIFF mode is enabled, you collect sniffed frames into different buffer. Then actions 'print diff' and 'print diff (ne ID only)' available. Usecase: [https://asintsov.blogspot.de/2016/04/cantoolz-modstat-diff-mode.html](https://asintsov.blogspot.de/2016/04/cantoolz-modstat-diff-mode.html)
 
 **Print Diff frames** - I, 1 parameter(optional): NUM
 
