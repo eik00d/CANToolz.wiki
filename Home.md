@@ -13,4 +13,4 @@ Info about modules:
 
 WEB GUI Screenshot:
 
-![](https://4.bp.blogspot.com/-e9nWx7Nn9vY/VxZR2_tzd_I/AAAAAAAAAQY/prc9IPf025MYW29TjksKjQnUNncRYpRwwCLcB/s1600/h2.png)
+![](https://4.bp.blogspot.com/-yFfoB__yfhQ/VxZMaaSfY6I/AAAAAAAAAQA/G8p056Vz36AYoZj9RGUKwCrjbkrUWnBeQCLcB/s1600/h1.png)
