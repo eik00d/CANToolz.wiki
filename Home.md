@@ -1,6 +1,17 @@
 # Welcome to the CANToolz wiki!
 
-TBD. 
+This tool can be used as:
+* Automated tests framework (on CAN bus)
+* CAN ECU/tests prototyping
+* Blackbox analysis  of CAN traffic
+* Traffic replay
+* MITM
+* Fuzzing
+* UDS scanning
+
+Supports UDS, ISO-TP
+
+There are not enough docs... but what we have..
 
 Also some API and design info can be found here - [Into into CANToolz](http://asintsov.blogspot.de/2016/03/yet-another-car-hacking-tool.html)
 
