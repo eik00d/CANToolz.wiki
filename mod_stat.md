@@ -5,7 +5,7 @@ This module is designed for CAN traffic sniffing and analyses. Module receives C
 
 **uds_shift**  - optional. default value is  8. 
 
-This parameter tells module which offset should be used for UDS response ID. By default response ID on UDS request is +8 to ID of UDS request.
+This parameter tells module which offset should be used for UDS response ID. By default response ID on UDS request is +8 to ID of UDS request. For other vendors it can be other value, for example for VW it could be 0x6a.
 
 **meta_file** - optional. no values by default.
 
