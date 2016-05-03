@@ -11,7 +11,7 @@ If this parameter is set then gen+replay will try to load CAN frames from file o
 
 **delay**  - optional. default value is 0. 
 
-If this parameter is set, then during replay action this delay (in seconds, but you could use float) will be set between sending each CAN frame.
+If this parameter is set, then during replay action this delay (in seconds, but you could use float) will be set between sending each CAN frame. !!WARNING!! this parameter is very important (not only here, but also for gen_ping and gen_fuzz) because if you start sending CAN frames too often then you will make DoS in the CAN Bus. SO delay is very important for proper functionality. 
 
 ### user commands
 
