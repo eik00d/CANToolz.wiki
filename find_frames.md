@@ -57,3 +57,6 @@ Config file will look like that:
 That's all we need. Let's run this: python cantoolz.py -g w -c this_config.py
 Then you can use web-browser and follow this link: [http://localhost:4444/](http://localhost:4444/)
 
+![](http://imagizer.imageshack.us/v2/800x600q90/924/f3qiDz.png)
+
+Here you can see WEB GUI and actions from config. You could click on each action, to see parameters and commands. You can change parameters and send commands. So first we need to collect simple set of traffic with no actions. We will use this set to make diffs with other traffic sets that have some actions inside we want to find. For that just turn on car, wait few seconds and press START. After one minute we will have enough data for doing diffs, so click on **mod_stat** and send STOP command to that module. After that we are ready  for collection traffic with action. For that we need to create another buffer in **mod_stat**
