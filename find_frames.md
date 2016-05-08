@@ -14,7 +14,7 @@ First of all we need to find a CAN bus where those commands are flying. For 99% 
 
 ![60Ohm (terminated)](http://imagizer.imageshack.us/v2/640x480q90/924/3DSYQU.jpg)
 
-When you have found needed CAN bus, you should connect device (USBtin, for example. For my opinion it is best USB2CAN device based on MCP2515). Be careful with HOW YOU connect to BUS. try do not CUT wires and etc. If possible use something like needles and connect into sockets, like we do. 
+When you have found needed CAN bus, you should connect device (USBtin, for example. For my opinion it is best USB2CAN device based on MCP2515). Be careful with HOW YOU connect to BUS. try do not CUT wires and etc. If possible use something like needles and connect them into sockets, like we doing. 
 
 Neeeeeedles:
 
