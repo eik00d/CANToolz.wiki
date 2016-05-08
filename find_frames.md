@@ -12,3 +12,4 @@ When you have found needed CAN bus, you should connect device (USBtin, for examp
 
 ФОТО ТУТ
 
+Now we ready to use **CANToolz**. And the logic here is pretty simple. Just sniff tow sets of CAN traffic - with action and without, then do simple set difference and find needed frame. Sounds simple but there is some small details. Let's do it.
