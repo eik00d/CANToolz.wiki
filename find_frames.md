@@ -41,4 +41,15 @@ Config file will look like that:
         {'hw_USBtin':    {'action':'write','pipe': 2}}   # Write generated packets (pings)
         ]
 
-load_modules - just describe modules we will need and o initial configuration. As we said, we need just 3 modules.
+**load_modules** - just enumeration of modules that we will need and also initial configuration for them. As we said, we need just 3 modules.
+
+**actions** - describes circuit of the test. Here we can see list of actions in order: from first to last. These action will be executed in the loop. Most important concept here is PIPE. It's kind of "parallelization" of action. I will describe how we can read this config  as one iteration of the loop:
+
+1) hw_USBtin will read one CANFrame from the BUS and put it into PIPE 1.
+2) mod_stat will read and save in memory one CANFrame from PIPE 1
+3) gen_replay is ready to send CANFrames when needed to PIPE 2
+4) hw_USBtin will read CANFrame from PIPE 2, and if there is one - write to the BUS
+
+That's all we need. Let's run this: python cantoolz.py -g w -c this_config.py
+Then you can use web-browser and follow this link: [http://localhost:4444/](http://localhost:4444/)
+
