@@ -7,7 +7,7 @@
 First of all we need to find a CAN bus where those commands are flying. For 99% you will not find these frames on OBDII, since this used only for diagnostics. So maximum you can find there could be status frames (like information about currents status of WINDOW's). You need to find CAN bus where these messages can be found. In general CAN bus is a differential pair (but there also possible that in YOUR can there can be 1 wire's CAN BUS, not classical pair....). In the Interent you can find help - first, original documentation from the vendor. Yes, this is not so easy, but it is possible for some  vendors and models. Second - custom-anti-thief solution often have documentation about how to install this system on each CAR, and in 99% cases there should be description of where are CAN buses, how to reach it and finally what colors those wires are. Anyway, most useful tool here is **MULTIMETER**. With help of multimeter you can try to detect if those wires are CAN or not, simply by checking resistance: it should be 60 or 120 ohm (depends on configuration and situation).    
 
 ![120ohm CAN Bus](https://drive.google.com/open?id=0B3z-1gm1qGqsMm5UTFFoZ0RROVk)
-![60Ohm (terminated)](https://drive.google.com/file/d/0B3z-1gm1qGqsMm5UTFFoZ0RROVk/view)
+![60Ohm (terminated)](https://drive.google.com/file/d/0B3z-1gm1qGqsMm5UTFFoZ0RROVk)
 
 When you have found needed CAN bus, you should connect device (USBtin, for example. For my opinion it is best USB2CAN device based on MCP2515). Be careful with HOW YOU connect to BUS. try do not CUT wires and etc. If possible use something like needles and connect into sockets, like we do. 
 
