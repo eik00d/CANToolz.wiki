@@ -11,27 +11,27 @@ This framework can be used as:
 
 CANToolz supports UDS and ISO-TP.
 
-Anyway, here we also collect use-cases and example of CANToolz usage. It can be used by enthusiast, who want to make own connected-car solution, by security researches, and by automotive developers. We will try to disclose all possible use-cases and stories. All of them based on real experience of CANToolz users and their own car's.  
+Anyway, here we also collect use-cases and example of CANToolz usage. It can be used by enthusiast, who want to make own connected-car solution, by security researches, and by automotive developers. We will try to disclose all possible use-cases and stories. All of them based on **real experience** of CANToolz users and their own car's.  
 
-**CANToolz use-cases*
+## CANToolz use-cases
 
-1) Black-Box analyzing:
+1) **Black-Box analyzing**:
 
 
 * [How to find control CAN frames: unlock doors and etc](https://github.com/eik00d/CANToolz/wiki/find_frames) by [@Z0ha4](https://twitter.com/Z0ha4), [@_Saplt](https://twitter.com/_Saplt), [@_j0hnni3](https://twitter.com/_j0hnni3)
 * [UDS Scan: how to detect UDS services](https://github.com/eik00d/CANToolz/wiki/uds_scan) by Anton Sysoev
 * TBD
 
-2) Fuzzing and vulnerability analysis:
+2) **Fuzzing and vulnerability analysis**:
 
-* [MITM/UDS Tester analyzer, how to find SecurityAccess key](https://github.com/eik00d/CANToolz/wiki/find_frames by Anton Sysoev(VW)
+* [MITM/UDS Tester analyzer, how to find SecurityAccess key](https://github.com/eik00d/CANToolz/wiki/find_frames) by Anton Sysoev
 * TBD
 
-3) Testing and validation in R^D:
+3) **Testing and validation in R^D**:
 
 * TBD
 
-4) Creating OWN modules:
+4) **Creating OWN modules**:
 
 * TBD
 
