@@ -29,8 +29,8 @@ Config file will look like that:
 
     # Load needed modules
     load_modules = {
-        'hw_USBtin':    {'port':'auto', 'debug':1, 'speed':500},  # IO hardware module
-        'gen_replay':   {'debug': 1},                             # Module for sniff and replay
+        'hw_USBtin':    {'port':'auto', 'speed':500},  # IO hardware module
+        'gen_replay':   {},                             # Module for sniff and replay
         'mod_stat':    {}                                         # Stats
     }
     # Now let's describe the logic of this test
@@ -41,3 +41,4 @@ Config file will look like that:
         {'hw_USBtin':    {'action':'write','pipe': 2}}   # Write generated packets (pings)
         ]
 
+load_modules - just describe modules we will need and o initial configuration. As we said, we need just 3 modules.
