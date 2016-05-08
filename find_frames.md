@@ -41,7 +41,7 @@ Config file will look like that:
         {'hw_USBtin':    {'action':'write','pipe': 2}}   # Write generated packets (pings)
         ]
 
-**load_modules** - just enumeration of modules that we will need and also initial configuration for them. As we said, we need just 3 modules.
+**load_modules** - just enumeration of modules that we will need and also initial configuration for them. As we said, we need just 3 modules. Interesting moment here is SPEED. If you do not know speed you can try to use oscilloscope, or just brute force values: high-speed bus normally is 500, low speed - 125, but there is a lot of exclusions 8)
 
 **actions** - describes circuit of the test. Here we can see list of actions in order: from first to last. These action will be executed in the loop. Most important concept here is PIPE. It's kind of "parallelization" of action. I will describe how we can read this config  as one iteration of the loop:
 
