@@ -1,6 +1,6 @@
 # Welcome to the CANToolz wiki!
 
-This tool can be used as:
+This framework can be used as:
 * Automated tests framework (on CAN bus)
 * CAN ECU/tests prototyping
 * Blackbox analysis  of CAN traffic
@@ -9,13 +9,24 @@ This tool can be used as:
 * Fuzzing
 * UDS scanning
 
-Supports UDS, ISO-TP
+CANToolz supports UDS and ISO-TP.
 
-There are not enough docs... but what we have..
+Anyway, here we also collect use-cases and example of CANToolz usage. It can be used by enthusiast, who want to make own connected-car solution, by security researches, and by automotive developers. We will try to disclose all possible use-cases and stories. All of them based on real experience of CANToolz users and their own car's.  
 
-Also some API and design info can be found here - [Into into CANToolz](http://asintsov.blogspot.de/2016/03/yet-another-car-hacking-tool.html)
+**CANToolz use-cases**:
+1) Black-Box analyzing:
+* [How to find control CAN frames](https://github.com/eik00d/CANToolz/wiki/find_frames) (by [@Z0ha4](https://twitter.com/Z0ha4), [@_Saplt](https://twitter.com/_Saplt), [@_j0hnni3](https://twitter.com/_j0hnni3), )
+* [UDS Scan](https://github.com/eik00d/CANToolz/wiki/uds_scan) by Anton Sysoev
+* TBD
+2) Fuzzing and vulnerability analysis:
+* [MITM/UDS Tester analyzer](https://github.com/eik00d/CANToolz/wiki/find_frames by Anton Sysoev
+* TBD
+3) Testing and validation in R^D:
+* TBD
+4) Creating OWN modules:
+* TBD
 
-Info about modules:
+# CANToolz modules HELP:
 
 * [mod_stat](https://github.com/eik00d/CANToolz/wiki/mod_stat)
 * [gen_replay](https://github.com/eik00d/CANToolz/wiki/gen_replay)
