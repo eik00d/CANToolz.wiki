@@ -13,7 +13,8 @@ CANToolz supports UDS and ISO-TP.
 
 Anyway, here we also collect use-cases and example of CANToolz usage. It can be used by enthusiast, who want to make own connected-car solution, by security researches, and by automotive developers. We will try to disclose all possible use-cases and stories. All of them based on real experience of CANToolz users and their own car's.  
 
-**CANToolz use-cases**:
+**CANToolz use-cases*
+
 1) Black-Box analyzing:
 
 
