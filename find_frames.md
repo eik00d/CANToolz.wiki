@@ -21,3 +21,23 @@ Neeeeeedles:
 ![](http://imagizer.imageshack.us/v2/640x480q90/922/zFNWDI.jpg)
 
 Now we ready to use **CANToolz**. And the logic here is pretty simple. Just sniff tow sets of CAN traffic - with action and without, then do simple set difference and find needed frame. Sounds simple but there is some small details. Let's do it.
+
+### Prepare config for CANToolz
+
+First step we need to prepare config. We need next modules: **hw_USBTin** for CAN bus I/O, then we need **mod_stat** for DIFF sets and collecting traffic. Additionally we might need **gen_replay**if we want to replay DIFF dumps back to BUS.
+Config file will look like that:
+
+    # Load needed modules
+    load_modules = {
+        'hw_USBtin':    {'port':'auto', 'debug':1, 'speed':500},  # IO hardware module
+        'gen_replay':   {'debug': 1},                             # Module for sniff and replay
+        'mod_stat':    {}                                         # Stats
+    }
+    # Now let's describe the logic of this test
+    actions = [
+        {'hw_USBtin':   {'action': 'read','pipe': 1}},   # Read to PIPE 1
+        {'mod_stat':{}},                                 # Dump DIFF replay or replay from PIPE 1
+        {'gen_replay':    {'pipe': 2, 'delay':0.06}},    # Load dumped and then replay to PIPE 2
+        {'hw_USBtin':    {'action':'write','pipe': 2}}   # Write generated packets (pings)
+        ]
+
