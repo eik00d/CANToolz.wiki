@@ -1,0 +1,7 @@
+# How to find control/signal CAN frames
+
+**Target**: we want to find, which CAN frame do some chosen action. Let's say we want to control WINDOWS actions, like UP and DOWN.
+
+## Find needed CAN bus.
+
+First of all we need to find a CAN bus where those commands are flying. For 99% you will not find these frames on OBDII, since this used only for diagnostics. So maximum you can find there could be status frames (like information about currents status of WINDOW's). You need to find CAN bus where these messages can be found. In general CAN bus is a differential pair (but there also possible that in YOUR can there can be 1 wire's CAN BUS, not classical pair....). In the Interent you can find help - first, original documentation from the vendor. Yes, this is not so easy, but it is possible for some  vendors and models. Second - custom-anti-thief solution often have documentation about how to install this system on each CAR, and in 99% cases there should be description of where are CAN buses, how to reach it and finally what colors those wires are. Anyway, most useful tool here is **MULTIMETER**. With help of multimeter you can try to detect if those wires are CAN or not, simply by checking resistance: it should be 60 or 120 ohm (depends on configuration and situation).    
