@@ -69,7 +69,7 @@ way. Let's do  a diff betwinn two buffers we have as we wanted. But even there w
 
 ![](http://imagizer.imageshack.us/v2/800x600q90/921/hgoBXH.png)
  
-As you can see it is not helping. BUT, we knwo that if this is command, than it should be changed in "binary" form. Because before WINDOWS were closed, now they are opened. So if can set filter, on DIFF, like how many different uniq values we are looking for, then it should help. Let's do it!
+As you can see this is not helping. BUT, we know that if this "command" is here, then it's value should be changed in "binary" form. Because before WINDOWS were closed, now they are opened. So if can set filter, on DIFF, like how many different uniq values we are looking for each DIFF ID, then it should help. Let's do it!
 
 ![](http://imagizer.imageshack.us/v2/800x600q90/921/xgFXdI.png)
 
