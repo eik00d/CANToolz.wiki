@@ -2,7 +2,7 @@
 
 **Target**: we want to find if some UDS services are available from OBDII socket. And if yes, then what ID they have
  
-## Connect to OBDII and scan
+## Connect to OBDII and do a UDS scan
 
 Our task is pretty simple. We want to connect CANToolz to OBDII, and find few UDS services (those service most interestiong from security point of view, and they available from OBD2!). Problem with UDS that it is not sending any messages in the bus, so until you send UDS request, you will find nothing in the bus. On some cars OBD2 is totally empty. If course if you have UDS Client software/device, you can sniff it, but also it is possible to scan all arbitration ID from OBD2 to find if we have some services (maybe even those that not used by Client Software). Anyway our method here is VERY CLOSE to simple TCP PORT scanning. You send request - and if service available you will get a response. First of all we need a config for CANtoolz:
 
