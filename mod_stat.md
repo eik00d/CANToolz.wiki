@@ -29,7 +29,7 @@ None.
 
 ### user commands
 
-**Print current table** - p
+**Print current table** - cmd:p parameters:none
 
 Print all sniffed frames in short table. Example of output:
 
@@ -46,7 +46,7 @@ Print all sniffed frames in short table. Example of output:
 
 DESCR field will be set only if META data exists for that ID.
 
-**Analyses of captured traffic** - a, <params>
+**Analyses of captured traffic** - cmd:a parameters:<UDS|ISO|FRAG|ALL(defaut)>,[buffer index]
 
 Analyzing of captured traffic. If no parameters then all analyzing methods will be executed:
 
@@ -62,41 +62,49 @@ FRAG - mod_stat will try to find control/index byte to fragment all chain. By de
 ISO - mod_stat will try to find messages that have been sent in ISO-TP (ISO 15765-2) format and print those
 UDS - mod_stat will try to find UDS services(ISO 14229-1:2013) based on sniffed requests and responses (over ISO-TP)
 
+buffer index - which buffer use. If not set then ALL buffers will be parsed.
+
+**    - UDS shift value** - cmd:u params: [shift value]
+Used by previous command. Same thing as **uds_shift** in init section.
+ 
 **Enable/Disable Diff mode** - F
 
 When DIFF mode is enabled, you collect sniffed frames into different buffer. Then actions 'print diff' and 'print diff (ne ID only)' available. Usecase: [https://asintsov.blogspot.de/2016/05/cantoolz-iso-tp-and-diff-updates.html](https://asintsov.blogspot.de/2016/05/cantoolz-iso-tp-and-diff-updates.html)
 
-**Print Diff frames** - I, 1 parameter(optional): NUM
+**Switch sniffing to a new buffer** - cmd:D, parameters:[name]
 
-Available only in Diff mode. Doing comparison of all CAN frames collected in DIFF mode with CAN frames that were collected before DIFF mode was enabled. Then print only CAN frames that were found only during DIFF mode, but not before. This can be used to find "changes" in CAN traffic (data section have been changed). NUM - is filter by count.
+Switch sniffing CAN frames to a new buffer. You can name it if you want. Each buffer has uniq. index value which user should use if he wants to work with data from that buffer.
 
-**Print Diff frames (new ID only)** - N,  1 parameter(optional): NUM
+**Print Diff between two buffers**  - cmd:I parameters: [buffer index 1], [buffer index 2], [uniq values max]
 
-Available only in Diff mode. Doing comparison of all CAN frames collected in DIFF mode with CAN frames that were collected before DIFF mode was enabled. Then print only CAN frames with new Arbitration ID (those ID found onl during DIFF mode, but not before). This can be used to find "new devices" in CAN traffic. NUM - is filter by count.
+Doing diff between two buffer with following indexes. If indexes not set, then last two buffers will be used. 
+If last parameter(uniq values max) is set (number), then results of the diff will be filtered by only those ID that have not more then 'uniq values max' different values.
 
-**Dump Diff in replay format** - Y, 1 parameter: filename
-Available only in Diff mode. Dump DIFF frames (like I operation) into replay file. Can be replayed with  [gen_replay](https://github.com/eik00d/CANToolz/wiki/gen_replay)
+**Print Diff between two buffers (new ID only)** - cmd:N parameters:[buffer index 1], [buffer index 2]
 
-**Clean table** - c
+Doing diff between two buffer with following indexes. If indexes not set, then last two buffers will be used. 
+This diff is based only on Arbitration ID.
+
+**Clean table** - cmd:c
 
 Free memory and clean all saved frames.
 
-**Meta-data: add description for ID** - i, 3 parameters: ID, regex, description
+**Meta-data: add description for ID** - cmd:i, parameters: ID, regex, description
 
 Add comment for chosen CAN frame ID as META data
 
-**Load meta-data** - l, 1 parameter: filename
+**Load meta-data** - cmd:l, parameters: filename
 
 Load META data from the file
 
-**Save meta-data** - z, 1 parameter: filename
+**Save meta-data** - cmd:z, parameters: filename
 
 Save current META data to file
 
-**Dump ALL in replay format** - r, 1 parameter: filename
+**Dump ALL in replay format** - cmd:r, parameters: filename, index
 
-Save ALL sniffed CAN frames in replay format. Later you can share this file with colleagues or replay by yourself without car (via [gen_replay](https://github.com/eik00d/CANToolz/wiki/gen_replay) module)
+Save CAN framesfrom all buffers or only from buffer with chosen index  in replay format. Later you can share this file with colleagues or replay by yourself without having a car (via [gen_replay](https://github.com/eik00d/CANToolz/wiki/gen_replay) module)
 
-**Dump STAT in CSV format ** - d, 1 parameter: filename
+**Dump STAT in CSV format ** - cmd:d, parameters: filename, index
 
 Save statistics table (like you see when you do 'print table') into CSV file. 
