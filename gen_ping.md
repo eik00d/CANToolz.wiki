@@ -39,3 +39,6 @@ Used only in UDS mode. Here we describe which UDS services and subcommand should
 **Start/Stop** - cmd:s parameters:none
 
 Start PING. (or stop if it is ongoing)
+
+
+Please see example of usage in [https://github.com/eik00d/CANToolz/wiki/uds_scan](https://github.com/eik00d/CANToolz/wiki/uds_scan)
