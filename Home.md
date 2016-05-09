@@ -39,6 +39,7 @@ Anyway, here we also collect use-cases and example of CANToolz usage. It can be 
 
 * [mod_stat](https://github.com/eik00d/CANToolz/wiki/mod_stat)
 * [gen_replay](https://github.com/eik00d/CANToolz/wiki/gen_replay)
+* [gen_ping](https://github.com/eik00d/CANToolz/wiki/gen_ping)
 * in process to add more docs
 
 
