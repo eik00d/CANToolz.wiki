@@ -19,7 +19,7 @@ Anyway, here we also collect use-cases and example of CANToolz usage. It can be 
 
 
 * [How to find control CAN frames: unlock doors and etc](https://github.com/eik00d/CANToolz/wiki/find_frames) by [@Z0ha4](https://twitter.com/Z0ha4), [@_Saplt](https://twitter.com/_Saplt), [@_j0hnni3](https://twitter.com/_j0hnni3)
-* [UDS Scan: how to detect UDS services](https://github.com/eik00d/CANToolz/wiki/uds_scan) by Anton Sysoev
+* [UDS Scan: how to find UDS services](https://github.com/eik00d/CANToolz/wiki/uds_scan) by Anton Sysoev
 * TBD
 
 2) **Fuzzing and vulnerability analysis**:
