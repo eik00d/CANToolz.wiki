@@ -103,8 +103,8 @@ Save current META data to file
 
 **Dump ALL in replay format** - cmd:r, parameters: filename, index
 
-Save CAN framesfrom all buffers or only from buffer with chosen index  in replay format. Later you can share this file with colleagues or replay by yourself without having a car (via [gen_replay](https://github.com/eik00d/CANToolz/wiki/gen_replay) module)
+Save CAN framesfrom all buffers or only from buffer with chosen index  in replay format. Later you can share this file with colleagues or replay by yourself without having a car via [gen_replay]https://github.com/eik00d/CANToolz/wiki/gen_replay) module
 
-**Dump STAT in CSV format ** - cmd:d, parameters: filename, index
+**Dump STAT in CSV format** - cmd:d, parameters: filename, index
 
 Save statistics table (like you see when you do 'print table') into CSV file. 
