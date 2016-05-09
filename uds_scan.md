@@ -40,3 +40,5 @@ For example in some cars you need to use padding to 8 bytes, even if your reques
 ![](http://imagizer.imageshack.us/v2/800x600q90/923/gSXI1L.png)
 
 You see that in some cases response is ERROR. This cold be because CANToolz do not know response value and try to interpret it as a error - this can and will be improved with help of community. Anyway we can get full list of ID where we have UDS service and we can continue research for that targets! 
+
+by Alexey Sintsov and Anton Sysoev
