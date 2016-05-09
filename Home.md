@@ -24,7 +24,7 @@ Anyway, here we also collect use-cases and example of CANToolz usage. It can be 
 
 2) **Fuzzing and vulnerability analysis**:
 
-* [MITM/UDS Tester analyzer, how to find SecurityAccess key](https://github.com/eik00d/CANToolz/wiki/find_frames) by Anton Sysoev
+* [MITM/UDS Tester analyzer, how to find SecurityAccess key](https://github.com/eik00d/CANToolz/wiki/UDS_tester_sniff) by Anton Sysoev
 * TBD
 
 3) **Testing and validation in R^D**:
