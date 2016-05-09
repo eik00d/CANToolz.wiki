@@ -73,7 +73,7 @@ As you can see it is not helping. BUT, we knwo that if this is command, than it 
 
 ![](http://imagizer.imageshack.us/v2/800x600q90/921/xgFXdI.png)
 
-So here is much less data to analyze. Now we can replay it even to check if we are right. Also we can check each ID from this list (or if can SEE what is looks like command here,b y 7th sense) by using "Search ID in all buffers". It will help us to see how this frame was changed from one buffer to another. Anyway, one from this frames is what we are looking for. 
+So here is much less data to analyze. Now we can replay it even to check if we are right. Also we can check each ID from this list (or if you can SEE which frame is looks like command here) by using "Search ID in all buffers". It will help us to see how this frame was changed from one buffer to another. Anyway, one from this frames is what we are looking for. 
 
 
 by Alexey Sintsov, [@Z0ha4](https://twitter.com/Z0ha4), [@_Saplt](https://twitter.com/_Saplt), [@_j0hnni3](https://twitter.com/_j0hnni3)
