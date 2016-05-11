@@ -8,15 +8,16 @@ UDS Client software connected to OBD2. Use USBtin of CANToolz to connect to same
 
 Ok,that is what Anton has sniffed:
 
-![](http://imagizer.imageshack.us/v2/1024x768q90/922/3bmSXS.png)
+![](http://imagizer.imageshack.us/v2/1024x768q90/922/SxsFkK.png)
 
 
 SecurityAccess was found... but with strange sub-commands. Normally there should be 0x01/0x02 for sub-commands. I did not heard about 0x03/0x04. Looks like simple seed/challenge and response? Who knows... Anyway i have asked Anton to make one more action with that ECU and see another authentication through SecurityAccesss, this is second dump:
 
-![](http://imagizer.imageshack.us/v2/1024x768q90/921/yav936.png)
+![](http://imagizer.imageshack.us/v2/1024x768q90/924/6jdhcB.png)
 
-If this is SecurityAccess auth. for action (Parameter Write) to ECU 0x7a4, then you can see that it is pretty broken. Because pass code is equal CHALLENGE +0x1102. 
+If this is SecurityAccess auth. for action (Parameter Write) to ECU 0x7a4, then you can see that it is pretty easy. Because pass code is equal CHALLENGE/SEED +0x1102.  
 
-We tried the same action after "car's reboot" on another day, and the same +0x1102 was confirmed. We are not sure if this is big issue or important auth. action (that is why we publish this here, this ECU is not critical at all) but this is a good example of how CANToolz can be used for such kind of analysis 8)
+Actually this is PIN code from this ECU, that should be provided by Tester software user, so in this case it is NOT a vulnerability, but this is a good example of how CANToolz can be used for such kind of analysis 8) 
+Next steps will be - trying to bruteforce this PIN (with ECU reset/DoS attempts to reset fails counter on this ECU), but this is another story...
 
 By Alexey Sintsov and Anton Sysoev
