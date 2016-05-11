@@ -35,10 +35,10 @@ When config is ready, run CANToolz, and press Activate on **gen_ping**. After sc
 
 In some case it will not work right, because it is about 'custom' UDS/ISO-TP implementation that depends from automotive vendor. 
 
-For example in some cars you need to use padding to 8 bytes, even if your request is less than 8 bytes. Some vendors have different difference between request ID and response ID (in CAN we have only ID which are used as pointer, so in general for UDS, response ID uses request ID + 0x08, but different vendors can change this value). In canse if vendor do not use 0x08, anyway you can see/guess this 'shift', and set it in **mod_stat**. So in next example, vendor are use padding 0x55, and 'shift' between request and response - 0x6a. (regarding black box, shift you can find, but with padding could be problems, you need to do scan without padding, then if nothing found - with padding, but padding value can be any or you need to bruteforce in worst case).
+For example in some cars you need to use padding to 8 bytes, even if your request is less than 8 bytes. Some vendors have different difference between request ID and response ID (in CAN we have only ID which are used as pointer, so in general for UDS, response ID uses request ID + 0x08, but different vendors can change this value). In case if vendor do not use 0x08, anyway you can see/guess this 'shift', and set it in **mod_stat**. So in next example, vendor are use padding 0x55, and 'shift' between request and response - 0x6a (but for some services it is 0x8). (regarding black box, shift you can find, but with padding could be problems, you need to do scan without padding, then if nothing found - with padding, but padding value can be any or you need to bruteforce in worst case).
 
-![](http://imagizer.imageshack.us/v2/800x600q90/923/gSXI1L.png)
+![](http://imagizer.imageshack.us/v2/1024x768q90/923/VJRTsX.png)
 
-You see that in some cases response is ERROR. This could be because CANToolz does not know about response value and try to interpret it as an error - this can and will be improved with help of community. Anyway we can get full list of ID where we have UDS service and we can continue research for that targets! 
+Now we can get full list of ID where we have UDS service and we can continue research for that targets! 
 
 by Alexey Sintsov and Anton Sysoev
