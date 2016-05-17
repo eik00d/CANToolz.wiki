@@ -73,7 +73,7 @@ As you can see this is not helping. BUT, we know that if this "command" is here,
 
 ![](http://imagizer.imageshack.us/v2/800x600q90/921/xgFXdI.png)
 
-So here is much less data to analyze. Now we can replay it and this replay will work as needed. Also we can check each ID from this list (or if you can SEE which frame is looks like command here) by using "Search ID in all buffers". It will help us to see how this frame was changed from one buffer to another. Anyway, one if these frames is what we are looking for and find it is small diff set is work of 10 seconds. 
+So here is much less data to analyze. Now we can replay it and this replay will work as needed. Also we can check each ID from this list (or if you can SEE which frame is looks like command here) by using "Search ID in all buffers". It will help us to see how this frame was changed from one buffer to another. Anyway, one if these frames is exactly what we are looking for. To find it you need just use binary-search and for this small set it is easy and fast! 
 
 
 by Alexey Sintsov, [@Z0ha4](https://twitter.com/Z0ha4), [@_Saplt](https://twitter.com/_Saplt), [@_j0hnni3](https://twitter.com/_j0hnni3)
