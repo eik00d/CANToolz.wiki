@@ -34,9 +34,9 @@ like:
 
 Used only in UDS mode. Here we describe which UDS services and subcommand should be sent. sub can be:
 
-  Int value:  'sub':0x0d           - check for one sub-command
-  Str value:  'sub':'0x01-0x03'    - scan for range of sub commands
-  List value: 'sub':[0x01, 0x03]   - scan for chosen sub commands
+    Int value:  'sub':0x0d           - check for one sub-command
+    Str value:  'sub':'0x01-0x03'    - scan for range of sub commands
+    List value: 'sub':[0x01, 0x03]   - scan for chosen sub commands
 
 ### user commands
 
