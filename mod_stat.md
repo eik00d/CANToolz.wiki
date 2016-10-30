@@ -245,14 +245,16 @@ This parameter tells module which offset should be used for UDS response ID. By 
 
 Path to a META file that will be used for this traffic. META file describes already known things in the traffic. File format (and possible features):
 
-{
- 'description':{
-   (1337,'00FF'):'action 1 description',
-   (1337,'0000'):'action 2 description
+  {
+   'description':{
+     (1337,'00FF'):'action 1 description',
+     (1337,'0000'):'action 2 description
+    }
   }
-}
+
 
 1337 - CAN frame ID
+
 '00FF' - regex for CAN frame data
 
 So all frames 1337:3:00FF11 - will be commented as 'action 1 description'
