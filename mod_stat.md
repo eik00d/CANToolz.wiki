@@ -25,7 +25,7 @@ For STATCHECK features sthis module also generate some CAN traffic (replays).
 #### Print current table
 cmd: **p**
 
-parameters: [index]
+parameters: > [index]
 
 example: 1
 
