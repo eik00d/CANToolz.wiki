@@ -25,7 +25,7 @@ For STATCHECK features sthis module also generate some CAN traffic (replays).
 #### Print current table
 cmd: **p**
 
-parameters: > [index]
+parameters: `[index]`
 
 example: 1
 
@@ -35,13 +35,13 @@ Print stats for CAN frames in buffer with index 1. If buffer index is not specif
 #### Analysis of captured traffic
 cmd: **a**
 
-parameter 1: <UDS|ISO|FRAG|ALL(defaut)>
+parameter 1: `<UDS|ISO|FRAG|ALL(defaut)>`
 
 * UDS  - Detect UDS sessions
 * ISO  - Detect CAN trffic in ISO TP format
 * FRAG - Detect loops with counter/index in first byte.
 
-parameter 2: [buffer index]
+parameter 2: `[buffer index]`
 
 example: UDS, 1
 
@@ -53,7 +53,7 @@ Parameter 2 specifies a buffer (by index) that should be used. if not specified,
 ####     - UDS shift value
 cmd: **u**
 
-parameter 1: [shift value]
+parameter 1: `[shift value]`
 
 example: 0x20
 
@@ -65,7 +65,7 @@ By default **Analysis of captured traffic** for UDS analysis using UDS ID shift 
 #### Switch sniffing to a new buffer
 cmd: **D**
 
-parameter 1: [name]
+parameter 1: `[name]`
 
 example: Unlock_Action
 
@@ -76,11 +76,11 @@ Create a new buffer (index value will be increased by 1). All new CAN frames wil
 #### Print Diff between two buffers
 cmd: **I**
 
-parameter 1: [buffer index 1]
+parameter 1: `[buffer index 1]`
 
-parameter 2: [buffer index 2]
+parameter 2: `[buffer index 2]`
 
-parameter 3: [uniq values max]
+parameter 3: `[uniq values max]`
 
 example: 0, 1, 2
 
@@ -97,11 +97,11 @@ If last parameter is not set then no additional filter applied.
 #### Dump Diff in replay format
 cmd: **Y**
 
-parameter 1: <filename>
+parameter 1: `<filename>`
 
-parameter 2: [buffer index 1,buffer index 2]
+parameter 2: `[buffer index 1,buffer index 2]`
 
-parameter 3: [uniq values max]
+parameter 3: `[uniq values max]`
 
 example: dump_cantoolz.replay, 0, 1 , 2
 
@@ -112,7 +112,7 @@ Same as above, but output will be saved as CANToolz replay file that could be us
 #### Search ID in all buffers
 cmd: **F**
 
-parameter 1: <ID>
+parameter 1: `<ID>`
 
 example: 0x70f
 
@@ -121,7 +121,7 @@ Find all CAN frames with arbitration ID 0x70F in all buffers.
 #### STATCHECK: profiling on normal traffic (EXPEREMENTAL)
 cmd: **train**
 
-parameter 1: [buffer index]
+parameter 1: `[buffer index]`
 
 example: 1
 
@@ -133,7 +133,7 @@ Currently this function 'rermember' bits that have been changed for each ID. Als
 #### STATCHECK: find abnormalities on 'event' traffic  (EXPEREMENTAL)
 cmd: **check**
 
-parameter 1: [buffer index]
+parameter 1: `[buffer index]`
 
 example: 1
 
@@ -149,7 +149,7 @@ When all previous STATCHECK  functions passed we could try to find 'main action 
 #### Load Replay dumps from files into buffers
 cmd: ***load*
 
-parameter: filename1[,filename2,...]
+parameter: `filename1[,filename2,...]`
 
 Load CAN frames stored in CANToolz eplay format. Each file will be loaded into new buffer. New buffers will be named as files.
 
@@ -161,7 +161,7 @@ Clean all buffers and memory.
 #### Meta-data: add description for frames
 cmd: **i**
 
-parameters: <ID>, <data regex ASCII HEX>, <description>
+parameters: `<ID>, <data regex ASCII HEX>, <description>`
 
 example: 0x70f, ..2F2F.*, Unlock command
 
@@ -173,7 +173,7 @@ Add description for CAN frames. This will be stored and applied each time your c
 #### Meta-data: bits fields description
 cmd: **bits**
 
-parameters: <ID>, <LEN>, <TYPE>:<LAST BIT INDEX>:<DESCRIPTION>[,...]
+parameters: `<ID>, <LEN>, <TYPE>:<LAST BIT INDEX>:<DESCRIPTION>[,...]`
 
 * ID:  Arbitration ID
 * LEN: Length of CAN frame
@@ -196,21 +196,21 @@ These 'extraction rules' will be stored and applied each time your call next fun
 #### Save meta-data
 cmd: **z**
 
-Parameter: <filename>
+Parameter: `<filename>`
 
 Save all meta-data rules to the file
 
 #### Load meta-data
 cmd: **l**
 
-Parameter: <filename>
+Parameter: `<filename>`
 
 Load all meta-data rules from the file
 
 #### Dump buffer (if index is empty then all) in replay format
 cmd: **r**
 
-Parameter: <filename>, [index]
+Parameter: `<filename>, [index]`
 
 Example: dump.replay, 2
 
@@ -219,7 +219,7 @@ Dump all CAN frames form buffer with index 2 into file dump.replay
 #### Dump buffer (if index is empty then all) in CSV format
 cmd: **d2**
 
-Parameter: <filename>, [index]
+Parameter: `<filename>, [index]`
 
 Example: dump.csv, 2
 
@@ -228,7 +228,7 @@ Dump all CAN frames form buffer with index 2 into file dump.csv. If no index spe
 #### Dump STATS for buffer (if index is empty then all) in CSV format
 cmd: **d**
 
-Parameter: <filename>, [index]
+Parameter: `<filename>, [index]`
 
 Example: dump.csv, 2
 
